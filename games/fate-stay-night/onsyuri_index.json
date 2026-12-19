@@ -1,0 +1,38 @@
+{
+  "title": "Fate/stay night 한글판",
+  "gamedir": "/onsyuri/fate-stay-night",
+  "savedir": "/onsyuri_save/fate-stay-night",
+  "args": [
+    "--enc:utf8"
+  ],
+  "files": [
+    {
+      "path": "0.txt",
+      "url": "data/0.txt",
+      "size": 11547727
+    },
+    {
+      "path": "arc.nsa",
+      "urls": [
+        "data/arc.nsa.part000",
+        "data/arc.nsa.part001",
+        "data/arc.nsa.part002",
+        "data/arc.nsa.part003",
+        "data/arc.nsa.part004",
+        "data/arc.nsa.part005",
+        "data/arc.nsa.part006"
+      ],
+      "size": 621240374
+    },
+    {
+      "path": "arc2.nsa",
+      "url": "data/arc2.nsa",
+      "size": 219595
+    },
+    {
+      "path": "default.ttf",
+      "url": "data/default.ttf",
+      "size": 4514980
+    }
+  ]
+}
